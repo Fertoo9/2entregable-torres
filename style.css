@@ -1,0 +1,185 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Le damos estil y personalidad al body */
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.container {
+  background: rgba(22, 33, 62, 0.95);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+  width: 420px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+  color: #e94560;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.config, .options {
+  margin: 15px 0;
+  text-align: left;
+}
+
+input[type="number"], input[type="text"] {
+  padding: 8px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+input[type="number"] {
+  width: 100%;
+}
+
+.options label {
+  display: block;
+  margin: 5px 0;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-around;
+  margin: 15px 0;
+}
+
+button {
+  background: #0f3460;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #e94560;
+  transform: scale(1.05);
+}
+
+/* Le damos estilo a la salida */
+.output {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+#password {
+  width: 70%;
+}
+
+#copyBtn {
+  width: 25%;
+}
+
+/* estilo para la contraseña personalizada  */
+
+.custom {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+#customPassword {
+  width: 70%;
+}
+
+/* estilos para la barra de seguridad */
+
+.strength-container {
+  width: 100%;
+  background: #333;
+  height: 8px;
+  border-radius: 5px;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+#strengthBar {
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease-in-out, background 0.3s;
+  border-radius: 5px;
+}
+
+.strength-text {
+  font-size: 13px;
+  margin-bottom: 5px;
+  color: #ccc;
+}
+
+/* estilo del mensaje de error */
+
+.error {
+  color: #ff4d4d;
+  font-size: 13px;
+  margin-top: 5px;
+  min-height: 18px;
+}
+
+/* estilo para la lista */
+
+.list-actions {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+ul li {
+  background: #0f3460;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 14px;
+  text-align: left;
+  word-break: break-all;
+}
+
+/* estilo de footer */
+
+footer {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #aaa;
+}
+
+/* estilo para animaciones */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

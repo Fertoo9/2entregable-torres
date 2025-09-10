@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Generador de Contraseñas</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🔐 Generador de Contraseñas</h1>
+    <p class="subtitle">Crea contraseñas seguras o personalizadas y guárdalas fácilmente</p>
+    
+    <!-- Configuración -->
+
+    <div class="config">
+      <label for="length">Longitud:</label>
+      <input type="number" id="length" min="4" max="30" value="12">
+    </div>
+
+    <div class="options">
+      <label><input type="checkbox" id="includeUpper" checked> Mayúsculas</label>
+      <label><input type="checkbox" id="includeNumbers" checked> Números</label>
+      <label><input type="checkbox" id="includeSymbols" checked> Símbolos</label>
+    </div>
+
+    <div class="actions">
+      <button id="generateBtn">🎲 Generar</button>
+      <button id="saveBtn">💾 Guardar</button>
+    </div>
+
+    <!-- Contraseña generada -->
+
+    <div class="output">
+      <input type="text" id="password" readonly>
+      <button id="copyBtn">📋 Copiar</button>
+    </div>
+
+    <!-- Crear contraseña manual -->
+
+    <h2>✍️ Crear tu propia contraseña</h2>
+    <div class="custom">
+      <input type="text" id="customPassword" placeholder="Escribe tu contraseña...">
+      <button id="saveCustomBtn">💾 Guardar</button>
+    </div>
+
+    <!-- Barra de seguridad -->
+
+
+    <div class="strength-container">
+      <div id="strengthBar"></div>
+    </div>
+    <p id="strengthText" class="strength-text"></p>
+    <p id="errorMsg" class="error"></p>
+    
+    <!-- Contraseñas guardadas -->
+     
+    <h2>📂 Contraseñas guardadas</h2>
+    <div class="list-actions">
+      <button id="toggleVisibilityBtn">👁️ Mostrar/Ocultar</button>
+      <button id="clearAllBtn">🗑️ Eliminar todas</button>
+    </div>
+    <ul id="savedPasswords"></ul>
+  </div>
+
+  <footer>
+    <p> "© 2025 TorresGenerator. Todos los derechos reservados." </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
